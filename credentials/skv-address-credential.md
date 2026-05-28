@@ -24,5 +24,15 @@ Credential som innehåller folkbokföringsadress för en person, inklusive namn 
 
 - `postort` (string): Postort [mandatory] [sd=always]
 
+- `personal_administrative_number` (string): Svenskt personnummer [mandatory] [sd=always]
+
+- `given_name` (string): Förnamn [mandatory] [sd=always]
+
+- `family_name` (string): Efternamn [mandatory] [sd=always]
+
+- `birth_date` (string): Födelsedatum [mandatory] [sd=always]
+
+  
+
 
 
