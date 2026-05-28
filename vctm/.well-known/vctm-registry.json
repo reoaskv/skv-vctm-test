@@ -1,0 +1,28 @@
+{
+  "version": "1.0",
+  "generated": "2026-05-28T10:29:21Z",
+  "repository": {
+    "url": "https://github.com/skv-wallet-poc/skv-vctm-test",
+    "owner": "skv-wallet-poc",
+    "name": "skv-vctm-test",
+    "branch": "main",
+    "commit": "2df92773304faf8743fd71c7c4a936f67de242aa"
+  },
+  "credentials": [
+    {
+      "vct": "https://skatteverket.se/credentials/skv-address-credential",
+      "name": "SkvAddressCredential",
+      "source_file": "skv-address-credential.md",
+      "vctm_file": "skv-address-credential.vctm",
+      "last_modified": "2026-05-28T12:28:55+02:00",
+      "commit_history": [
+        {
+          "sha": "2df92773304faf8743fd71c7c4a936f67de242aa",
+          "message": "Update skv-address-credential.md",
+          "author": "reoaskv",
+          "date": "2026-05-28T12:28:55+02:00"
+        }
+      ]
+    }
+  ]
+}
